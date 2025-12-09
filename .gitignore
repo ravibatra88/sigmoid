@@ -1,0 +1,6 @@
+.venv/*
+outputs/*
+./outputs/*
+./outputs_v1/*
+outputs_v1/*
+*.csv
